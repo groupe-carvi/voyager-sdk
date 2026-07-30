@@ -1,0 +1,16 @@
+name: voyager-sdk
+id: ari:cloud:compass:e489ce12-950f-402e-8d4e-940f40450fe5:component/d3e19302-71bb-4ac1-ba88-53bb212819ec/1af018a3-21bb-4db8-85d0-ea0a0e0d89da
+description: To ensure developers can get the most out of our performance-leading hardware, we built the Voyager™ SDK which facilitates the development of high-performance applications.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/groupe-carvi/voyager-sdk
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
